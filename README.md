@@ -1,7 +1,6 @@
-# Проект "Приложение для анализа банковских операций"
-Проект находится в разработке, необходим для анализа транзакций, которые находятся в Excel-файле. 
-Приложение будет генерировать JSON-данные для веб-страниц, 
-формировать Excel-отчеты, а также предоставлять другие сервисы.
+# Проект "Проект поиск вакансий"
+Проект находится в разработке, необходим для поиска вакансий с сайта hh.ru и сохранения данных в файл json. 
+
 
 ## Содержание
 - [Технологии](#технологии)
@@ -17,24 +16,23 @@
 
 ## Описание
 
-Реализовано предоставление данных для:
-
-- Веб-страницы: Главная (main_page)
-- Сервисы: Поиск переводов физическим лицам (search_transfer) 
-- Отчеты: Траты по категории (spending_by_category)
-
 Структура проета состоит из пакетов и модулей:
+
+- [main.py](src/main.py) - Содержит основные функции приложения
+
 - src - содержит модули
-    - main.py
-    - reports.py 
-    - services.py
-    - views.py
-    - utils.py
+    - [hh_api.py](src/hh_api.py)
+    - [utils.py](src/utils.py)
+    - [work_data.py](src/work_data.py)
+    - [work_vacancies.py](src/work_vacancies.py)
 - tests - содержит тесты к модулям
-    - test_reports.py 
-    - test_services.py
-    - test_views.py
-    - test_utils.py
+    - [conftest.py](tests/conftest.py)
+    - [test_hh_api.py](tests/test_hh_api.py)
+    - [test_utils.py](tests/test_utils.py)
+    - [test_work_data.py](tests/test_work_data.py)
+    - [test_work_vacancies.py](tests/test_work_vacancies.py)
+- data - содержит данные
+- logs - логирование работы API
 
 
 ## Тестирование

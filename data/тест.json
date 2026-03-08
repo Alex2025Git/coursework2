@@ -1,0 +1,1302 @@
+[
+    {
+        "name": "Учитель",
+        "alternate_url": "https://hh.ru/vacancy/130963634",
+        "salary": {
+            "from": 400000
+        },
+        "snippet": {
+            "responsibility": "Описание отсутствует"
+        },
+        "area": {
+            "name": "Астана"
+        }
+    },
+    {
+        "name": "Мастер-портной в Дом Моды",
+        "alternate_url": "https://hh.ru/vacancy/130578874",
+        "salary": {
+            "from": 150000
+        },
+        "snippet": {
+            "responsibility": "Профессиональный и качественный отшив изделий по индивидуальным меркам клиента совместно с конструктором закройщиком и технологом определив технологию создания изделия и..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Менеджер по работе с партнерами",
+        "alternate_url": "https://hh.ru/vacancy/130860085",
+        "salary": {
+            "from": 110000
+        },
+        "snippet": {
+            "responsibility": "Мы сопровождаем бизнес на всех этапах работы с Китаем: от поиска и производства товара, до маркировки, логистики и сопровождения ВЭД. "
+        },
+        "area": {
+            "name": "Китай"
+        }
+    },
+    {
+        "name": "Frontend-разработчик",
+        "alternate_url": "https://hh.ru/vacancy/131038286",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Присоединиться к растущей команде MyBoards myboards.ru (первый релиз в Октябре 2024) и сделать свой вклад в развитие амбициозного проекта практически..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Перегонщик автомобилей",
+        "alternate_url": "https://hh.ru/vacancy/130990549",
+        "salary": {
+            "from": 55000
+        },
+        "snippet": {
+            "responsibility": "Показ авто новым водителям ( при необходимости провести <highlighttext>тест</highlighttext>- драйв). Выявление технических неисправностей: при мелких ( замена лампочек/ долив масла/ жидкостей иных..."
+        },
+        "area": {
+            "name": "Псков"
+        }
+    },
+    {
+        "name": "Middle QA инженер",
+        "alternate_url": "https://hh.ru/vacancy/130713738",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Подготовкой и актуализацией <highlighttext>тест</highlighttext>-кейсов/чек-листов (в zephyr), <highlighttext>тест</highlighttext>-планов и пр. тестовой документации, ведением тестовых прогонов и артефактов..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130981793",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Анализ требований и сопутствующей проектной документации. Разработка <highlighttext>тест</highlighttext> кейсов, формирование прогонов и <highlighttext>тест</highlighttext> планов. Проведение функционального, интеграционного, регрессионного и web..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Разработчик Python (Backend)",
+        "alternate_url": "https://hh.ru/vacancy/131034022",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Рефакторинг существующего кода для повышения производительности и поддерживаемости. Написание unit-<highlighttext>тестов</highlighttext> для обеспечения стабильности и качества выпускаемого функционала. "
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "Тестировщик ПО",
+        "alternate_url": "https://hh.ru/vacancy/131032242",
+        "salary": {
+            "from": 80000
+        },
+        "snippet": {
+            "responsibility": "Разработка методик, планов и сценариев тестирования. Написание технической документации. Подготовка и выполнение <highlighttext>тест</highlighttext> кейсов. Работа в баг-трекинговой системе. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Инженер по качеству (QA)",
+        "alternate_url": "https://hh.ru/vacancy/130686152",
+        "salary": {
+            "from": 120000
+        },
+        "snippet": {
+            "responsibility": "Тестирование web-приложений (backend / frontend). Тестирование Корпоративного портала на базе 1С. Проводить функциональное, регрессионное и интеграционное тестирование ПО. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Тестировщик ПО / QA engineer (ручное тестирование)",
+        "alternate_url": "https://hh.ru/vacancy/131031631",
+        "salary": {
+            "from": 80000
+        },
+        "snippet": {
+            "responsibility": "Следить за качеством продукта. Проводить регрессионное тестирование. Работать с баг-трекинговой системой (Redmine). Писать баг-репорты. Составлять <highlighttext>тест</highlighttext>-кейсы."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Frontend-разработчик",
+        "alternate_url": "https://hh.ru/vacancy/130976245",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разрабатывать и поддерживать качественный код backend на Node.js и на Vue.js. Покрывать код <highlighttext>тестами</highlighttext> (unit). Участвовать во всех этапах жизненного..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик системного ПО (QA-инженер)",
+        "alternate_url": "https://hh.ru/vacancy/131033256",
+        "salary": {
+            "from": 150000
+        },
+        "snippet": {
+            "responsibility": "ОС: Debian 12, Windows 7/10, Astra Linux Special Edition. Сети: Утилиты Debian, модули Python для анализа сетевого взаимодействия и..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Бухгалтер на первичную документацию",
+        "alternate_url": "https://hh.ru/vacancy/131040000",
+        "salary": {
+            "from": 60000
+        },
+        "snippet": {
+            "responsibility": "Разноска и обработка первичной документации (банк, реализация, счета-фактуры, авансовые отчеты и иное). Учет и списание материалов. Архивирование документов. "
+        },
+        "area": {
+            "name": "Пермь"
+        }
+    },
+    {
+        "name": "Junior Data Analyst",
+        "alternate_url": "https://hh.ru/vacancy/130980230",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Строить отчеты, выполнять ad-hoc задачи и участвовать в A/B-<highlighttext>тестах</highlighttext> от подготовки до выводов. Работать с ключевыми метриками..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Лидер компетенций по QA",
+        "alternate_url": "https://hh.ru/vacancy/131020093",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проведение собеседований и экспертная оценка кандидатов. Помощь в адаптации новых QA инженеров. Предоставление оценки компетенций QA инженеров. Подготовка планов развития..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Мойщик посуды",
+        "alternate_url": "https://hh.ru/vacancy/130576299",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Приготовление и выпечка хлебобулочных и кондитерских изделий. Замес и разделка <highlighttext>теста</highlighttext>, формовка изделий. Соблюдение рецептур и стандартов качества. "
+        },
+        "area": {
+            "name": "Астана"
+        }
+    },
+    {
+        "name": "Младший категорийный менеджер",
+        "alternate_url": "https://hh.ru/vacancy/130894995",
+        "salary": {
+            "from": 150000
+        },
+        "snippet": {
+            "responsibility": "Управление ассортиментом: участие в планировании и формировании заказов (включая сезонный buying), контроль товарных остатков и распределение по каналам продаж. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA Engineer | Crypto",
+        "alternate_url": "https://hh.ru/vacancy/130999508",
+        "salary": {
+            "from": 140000
+        },
+        "snippet": {
+            "responsibility": "Формирование и поддержка регрессионного тестирования. Проведение регресса и smoke-<highlighttext>тестов</highlighttext> перед релизами. Воспроизведение и описание багов, контроль исправлений. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Middle QA инженер",
+        "alternate_url": "https://hh.ru/vacancy/130408546",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Тестирование микросервисов и интеграций. Написание и ведение тестовой документации (<highlighttext>тест</highlighttext>-кейсы, чек-листы, баг-репорты). Работа с дизайнами (figma), с..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA-инженер",
+        "alternate_url": "https://hh.ru/vacancy/130987392",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проводить функциональное, интеграционное, регрессионное, UI и API тестирование. Создавать и поддерживать тестовую документацию (<highlighttext>тест</highlighttext>-кейсы, сценарии). Выявлять и фиксировать дефекты..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Сборщик беспилотных систем (БПС)",
+        "alternate_url": "https://hh.ru/vacancy/130900730",
+        "salary": {
+            "from": 7500
+        },
+        "snippet": {
+            "responsibility": "Сборка и комплектация беспилотных систем (рамы, двигатели, контроллеры, видеоаппаратура). Пайка и монтаж электронных компонентов. Настройка полетных контроллеров и калибровка оборудования..."
+        },
+        "area": {
+            "name": "Челябинск"
+        }
+    },
+    {
+        "name": "Junior Python-разработчик",
+        "alternate_url": "https://hh.ru/vacancy/130922274",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Написание unit-, интеграционных и end-to-end <highlighttext>тестов</highlighttext>. Участие в code review и соблюдение стандартов качества кода. Сборка и публикация..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Frontend-разработчик React",
+        "alternate_url": "https://hh.ru/vacancy/129263843",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Работа в Agile процессе (стримы и команды) с соблюдением релизного цикла. Проведение code review, написание <highlighttext>тестов</highlighttext>. Проектирование и написание API."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA Engineer Mobile - Middle+",
+        "alternate_url": "https://hh.ru/vacancy/130993764",
+        "salary": {
+            "from": 120000
+        },
+        "snippet": {
+            "responsibility": "ручное тестирование mobile / back-end. - написание <highlighttext>тест</highlighttext>-кейсов. - дизайн ревью. - проведение регрессов / смоков."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA инженер (ручное тестирование)",
+        "alternate_url": "https://hh.ru/vacancy/131020490",
+        "salary": {
+            "from": 100000
+        },
+        "snippet": {
+            "responsibility": "Создавать сценарии: писать <highlighttext>тест</highlighttext>-кейсы и сценарии для новой функциональности, чтобы ничего не упустить. Документировать итоги: составлять отчеты и понятную..."
+        },
+        "area": {
+            "name": "Нижний Новгород"
+        }
+    },
+    {
+        "name": "QA Engineer / Ручной тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130937136",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Обнаружение, документирование и отслеживание дефектов. Разработка тестовой документации (<highlighttext>тест</highlighttext>-планы, чек-листы, <highlighttext>тест</highlighttext>-кейсы, баг-репорты). Взаимодействие с разработчиками, аналитиками..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Senior Frontend Developer",
+        "alternate_url": "https://hh.ru/vacancy/130989944",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Мы в поиске Frontend разработчика в команду Рекламного видеоплеера. - Покрывать код unit <highlighttext>тестами</highlighttext>. - Принимать участие в разработке архитектуры."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик ПО",
+        "alternate_url": "https://hh.ru/vacancy/130897857",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка и согласование плана тестирования, <highlighttext>тест</highlighttext>-кейсов. Проведение интеграционного тестирования (REST API, Kafka)). Проведение тестирования по подготовленным заранее тестовым сценариям..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Java-разработчик CVM (продуктовая команда)",
+        "alternate_url": "https://hh.ru/vacancy/130911871",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка внутренних инструментов для разработчиков компании (фреймворк). Участие в проектировании решений и выборе подходов/технологий. Увеличение покрытия разрабатываемых решений <highlighttext>тестами</highlighttext>."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA manual specialist (Web)",
+        "alternate_url": "https://hh.ru/vacancy/130996811",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проведение ручного тестирования веб-сайтов. Составление тестовой документации: чек-листы, <highlighttext>тест</highlighttext>-кейсы, баг-репорты. Поиск, воспроизведение и документирование дефектов. "
+        },
+        "area": {
+            "name": "Минск"
+        }
+    },
+    {
+        "name": "Куратор в образовательный центр",
+        "alternate_url": "https://hh.ru/vacancy/131008944",
+        "salary": {
+            "from": 170000
+        },
+        "snippet": {
+            "responsibility": "Контроль качества проведения занятий и дополнительных секций (спикинг клаб, МОК <highlighttext>тест</highlighttext>). Контроль посещаемости и успеваемости клиентов. Курирование и консультация клиентов..."
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "Python Backend разработчик (Middle/Middle+)",
+        "alternate_url": "https://hh.ru/vacancy/131013138",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка архитектуры и API для разнообразных продуктов (AI-ассистент для встреч, офисные инструменты, сервис генерации видео). Самостоятельное ведение бэкенд-части..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Backend-разработчик Python",
+        "alternate_url": "https://hh.ru/vacancy/131024251",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Участие в проектировании отдельных модулей и сервисов. Разработка юнит, функциональных и интеграционных <highlighttext>тестов</highlighttext>. Работа в единой команде вместе с тимлидом..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Руководитель отдела разработки",
+        "alternate_url": "https://hh.ru/vacancy/131042702",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Вы будете участвовать в проектировании решений, согласовывать архитектурные подходы и стандарты, чтобы команды строили масштабируемые, понятные системы и мы предотвращали..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Senior Golang Developer",
+        "alternate_url": "https://hh.ru/vacancy/131006426",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка, тестирование и поддержка высокопроизводительных микросервисов на Go. Реализация API (REST). Настройка и оптимизация процессов CI/CD в GitLab для..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик (QA Engineer)",
+        "alternate_url": "https://hh.ru/vacancy/130647537",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проведение функционального тестирования web-приложений и сервисов. Разработка и актуализация <highlighttext>тест</highlighttext>-кейсов, чек-листов и другой тестовой документации. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA / Тестировщик ПО",
+        "alternate_url": "https://hh.ru/vacancy/130987273",
+        "salary": {
+            "from": 60000
+        },
+        "snippet": {
+            "responsibility": "Участие в формировании документации на этапе проектирования нового функционала. Сопровождение релизов, обеспечение контроля качества, взаимодействие с командой разработки. "
+        },
+        "area": {
+            "name": "Краснодар"
+        }
+    },
+    {
+        "name": "Аналитик",
+        "alternate_url": "https://hh.ru/vacancy/131000749",
+        "salary": {
+            "from": 150000
+        },
+        "snippet": {
+            "responsibility": "...данных о ценах конкурентов, формирование рекомендаций по корректировке прайсов. Участие в моделировании стратегий ценообразования (эластичность спроса, промо-механики, стресс-<highlighttext>тесты</highlighttext>)."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Медицинский работник",
+        "alternate_url": "https://hh.ru/vacancy/130993488",
+        "salary": {
+            "from": 250000
+        },
+        "snippet": {
+            "responsibility": "Осуществление контроля за состоянием производственной санитарии на рабочих местах. Ежедневный контроль алко-<highlighttext>теста</highlighttext>. Осуществление ежегодного медицинского осмотра для работников предприятия. "
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "Системный аналитик",
+        "alternate_url": "https://hh.ru/vacancy/130902238",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Анализ бизнес-процессов заказчика, сбор предъявляемых к информационной системе требований. Планирование проектов автоматизации, включая анализ трудозатрат, оценку сроков, контроль реализации. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик Fullstack (Middle)",
+        "alternate_url": "https://hh.ru/vacancy/130970926",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Создавать и актуализировать тестовую документацию: чек-листы, <highlighttext>тест</highlighttext>-кейсы, внутренние инструкции. Мониторить функционал в продакшене, сопровождать его интеграцию и использование. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Middle QA Engineer",
+        "alternate_url": "https://hh.ru/vacancy/130915415",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Подготовка и актуализация <highlighttext>тест</highlighttext>-кейсов, чек-листов и тестовой документации. Поднятие тестовых стендов и работа с окружением (Linux + Docker). "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Креативный редактор спецпроектов",
+        "alternate_url": "https://hh.ru/vacancy/130296381",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Писать тексты для самых разных форматов спецпроектов: лонгриды, сценарии для игр и <highlighttext>тестов</highlighttext>, нативные и промо материалы, репортажи и разборы. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Middle iOS developer",
+        "alternate_url": "https://hh.ru/vacancy/131007679",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Objective-C. Unit/UI-<highlighttext>тестов</highlighttext>, Snapshot-<highlighttext>тестов</highlighttext>. Performance Profiling. CI/CD. SwiftUI. Разработкой и поддержкой iOS-приложения на Swift. "
+        },
+        "area": {
+            "name": "Минск"
+        }
+    },
+    {
+        "name": "C#/.NET-разработчик",
+        "alternate_url": "https://hh.ru/vacancy/130937795",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проектирование и разработка IT-системы, используя стек .NET Core. Разработка <highlighttext>тестов</highlighttext> на xUnit. Интеграция приложения с внешними и внутренними сервисами. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик - стажер",
+        "alternate_url": "https://hh.ru/vacancy/131004117",
+        "salary": {
+            "from": 30000
+        },
+        "snippet": {
+            "responsibility": "Выявление ошибок. - Составление отчетов о найденных ошибках. - Ты активно используешь ПК и мобильные устройства, отслеживаешь новинки и получаешь удовольствие от..."
+        },
+        "area": {
+            "name": "Великий Новгород"
+        }
+    },
+    {
+        "name": "Middle / Senior QA Engineer",
+        "alternate_url": "https://hh.ru/vacancy/130920118",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Анализ требований, фиксирование и закрытие дефектов. Создание и актуализация <highlighttext>тест</highlighttext>-кейсов. Оптимизация бизнес-процессов при взаимодействии со смежными командами. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA Engineer",
+        "alternate_url": "https://hh.ru/vacancy/131040022",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Тестирование игры на мобильных платформах. Ведение <highlighttext>тест</highlighttext>-документации в необходимом объеме (составление <highlighttext>тест</highlighttext>-плана, чек-листов). Заведение и оформление дефектов..."
+        },
+        "area": {
+            "name": "Минск"
+        }
+    },
+    {
+        "name": "Стажер Python разработчик",
+        "alternate_url": "https://hh.ru/vacancy/130976679",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработкой и поддержкой микросервисов на Python. Интеграцией с внешними API и внутренними сервисами. Написанием unit- и integration-<highlighttext>тестов</highlighttext>. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Специалист по машинному обучению и искусственному интеллекту/Data Scientist",
+        "alternate_url": "https://hh.ru/vacancy/130969125",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разрабатывать ML-сервисы (сервисы по машинному обучению), связанных с обработкой естественного языка (классификация, суммаризация, NER (распознавание именованных сущностей), RAG (генерация..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Frontend-разработчик в команду CRM",
+        "alternate_url": "https://hh.ru/vacancy/130897224",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проектировать фичи в команде. Разрабатывать новые UI-компоненты. Обеспечивать быстродействие приложение с большим объёмом данных. Писать интеграционные <highlighttext>тесты</highlighttext>. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Специалист по проверке видео",
+        "alternate_url": "https://hh.ru/vacancy/130524518",
+        "salary": {
+            "from": 42000
+        },
+        "snippet": {
+            "responsibility": "Ознакомление с правилами, стандартами качества и критериями оценки видео. 5️⃣ Регистрация на платформе. Два обучающих блока. Короткий <highlighttext>тест</highlighttext>. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130930054",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка <highlighttext>тест</highlighttext>-кейсов и сценариев тестирования конфигураторов продукции. Проведение функционального, регрессионного, нагрузочного и UI-тестирования десктоп приложений. Выявление, документирование и..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Junior C# / ASP.NET Core разработчик",
+        "alternate_url": "https://hh.ru/vacancy/131045229",
+        "salary": {
+            "from": 40000
+        },
+        "snippet": {
+            "responsibility": "Разработка и поддержка REST API. Написание юнит-<highlighttext>тестов</highlighttext>. Исправление багов и рефакторинг существующего кода. Участие в код-ревью. "
+        },
+        "area": {
+            "name": "Нижний Новгород"
+        }
+    },
+    {
+        "name": "Инженер по ручному тестированию / Manual QA Engineer",
+        "alternate_url": "https://hh.ru/vacancy/130939407",
+        "salary": {
+            "from": 8
+        },
+        "snippet": {
+            "responsibility": "Создание, поддержка и улучшение тестовой документации (<highlighttext>тест</highlighttext>-кейсы, чек-листы, результаты тестирования). Регистрация и отслеживание багов, воспроизведение проблем и проверка..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Middle QA (manual)",
+        "alternate_url": "https://hh.ru/vacancy/131002817",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Разработка современных систем от PSI / SI / EPG генераторов для цифровых телевизионных сетей стандарта DVB, до систем подготовки контента к вещанию..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Тестировщик / Manual QA-engineer",
+        "alternate_url": "https://hh.ru/vacancy/130562447",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Ручное тестирование интеграций (REST, SOAP). Разработка тестовых планов, сценариев и написание <highlighttext>тест</highlighttext>-кейсов‚ чек-листов. Взаимодействовать с командой разработки. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Помощник кондитера/ранер кондитера",
+        "alternate_url": "https://hh.ru/vacancy/130924103",
+        "salary": {
+            "from": 190000
+        },
+        "snippet": {
+            "responsibility": "Приготовление кондитерских изделий, десертов по меню по технологическим картам. Раскатка <highlighttext>теста</highlighttext>."
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/131028906",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Анализ результатов, полученных во время прохождения <highlighttext>тестов</highlighttext>. Классификация выявленных ошибок и написание документации в базу знаний особенностей тестирования. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA - Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130930227",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Анализ требований и участие в обсуждении задач. Написание <highlighttext>тест</highlighttext>-кейсов и чек-листов. Подготовка тестовой документации. Ведение багов в Jira. "
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "Младший маркетолог",
+        "alternate_url": "https://hh.ru/vacancy/131011566",
+        "salary": {
+            "from": 60000
+        },
+        "snippet": {
+            "responsibility": "Работа с несколькими каналами продаж и коммуникаций: Проведение маркетинговых <highlighttext>тестов</highlighttext> и гипотез. Анализ результатов и усиление рабочих форматов. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Менеджер маркетплейса OZON бренда VOIS",
+        "alternate_url": "https://hh.ru/vacancy/130329534",
+        "salary": {
+            "from": 200000
+        },
+        "snippet": {
+            "responsibility": "Создание карточек товара, создание главных фото (в том числе для <highlighttext>тестов</highlighttext>), составление описания - за каждым менеджером будет закреплен персональный дизайнер. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик/QA Engineer Junior",
+        "alternate_url": "https://hh.ru/vacancy/130935038",
+        "salary": {
+            "from": 60000
+        },
+        "snippet": {
+            "responsibility": "Проведение тестирования сборок перед релизом. Создание и поддержка <highlighttext>тест</highlighttext>-кейсов для последующей автоматизации. Ручное тестирование пользовательского интерфейса. Оформление баг-репортов..."
+        },
+        "area": {
+            "name": "Казань"
+        }
+    },
+    {
+        "name": "Контент креатор",
+        "alternate_url": "https://hh.ru/vacancy/131036893",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Создавать короткие видео (TikTok / Shorts) - от идеи до съёмки. Придумывать сценарии, рубрики, форматы и тестировать гипотезы. Снимать на производстве, в..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Ассистент менеджера маркетплейса Lamoda (с перспективой роста до менеджера)",
+        "alternate_url": "https://hh.ru/vacancy/130969644",
+        "salary": {
+            "from": 35000
+        },
+        "snippet": {
+            "responsibility": "Участие в анализе основных показателей: показы, клики, конверсии, выкуп, маржинальность. Постановка простых гипотез и <highlighttext>тестов</highlighttext> по улучшению карточек и цен..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Инженер по тестированию",
+        "alternate_url": "https://hh.ru/vacancy/130893916",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Тестировать мобильные приложения на платформах iOS и Android. Проводить <highlighttext>тест</highlighttext>-анализ и писать тестовую документацию. Анализировать и тестировать требования. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "QA Engineer/Тестировщик (Middle,Senior)",
+        "alternate_url": "https://hh.ru/vacancy/130933062",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Оценка временных затрат на проведение тестирования. Создание необходимой документации в рамках своей зоны ответственности, в соответствии с методологическими стандартами Компании..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "FrontEnd разработчик (Next.js / Astro / Remix or similar)",
+        "alternate_url": "https://hh.ru/vacancy/131037854",
+        "salary": {
+            "from": 6000
+        },
+        "snippet": {
+            "responsibility": "Написание чистого, поддерживаемого кода на TypeScript. Взаимодействие с бизнес-аналитиками и стейкхолдерами для перевода требований в технические решения. Написание <highlighttext>тестов</highlighttext>..."
+        },
+        "area": {
+            "name": "Минск"
+        }
+    },
+    {
+        "name": "Ведущий бизнес-аналитик ELMA365",
+        "alternate_url": "https://hh.ru/vacancy/130926043",
+        "salary": {
+            "from": 400000
+        },
+        "snippet": {
+            "responsibility": "Формирование проектной документации: ТЗ, схемы BPMN (AS IS/TO BE), сценарии использования (Use Cases), <highlighttext>тест</highlighttext>-кейсы. Настройка процессов в ELMA..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Младший специалист по тестированию (Junior QA)",
+        "alternate_url": "https://hh.ru/vacancy/130997232",
+        "salary": {
+            "from": 40000
+        },
+        "snippet": {
+            "responsibility": "Ручное тестирование систем и приложений. Разработка тестовой документации (<highlighttext>тест</highlighttext>-кейсы, отчеты по тестированию). Регистрация и контроль исправления дефектов."
+        },
+        "area": {
+            "name": "Владимир"
+        }
+    },
+    {
+        "name": "Тестировщик (продукт «Фактор»)",
+        "alternate_url": "https://hh.ru/vacancy/131007092",
+        "salary": {
+            "from": 150000
+        },
+        "snippet": {
+            "responsibility": "Продукт: Автотесты - TestNG. Сборка - Gradle. Работа с СУБД. Выступать последним звеном в цепочке разработки: самостоятельно анализировать постановки задач, уточнять требования..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130282790",
+        "salary": {
+            "from": 100000
+        },
+        "snippet": {
+            "responsibility": "Ручное функциональное тестирование. Автотестирование. Написание <highlighttext>тест</highlighttext>-кейсов и чек-листов. Тестирование API. Написание и проведение ПМИ. Проверка соответствия продукта техническим..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Middle Manual QA-инженер",
+        "alternate_url": "https://hh.ru/vacancy/130961184",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Играем на стороне клиента. Работа в аккредитованной IT-компании."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Младший менеджер маркетплейса Wildberries",
+        "alternate_url": "https://hh.ru/vacancy/130731575",
+        "salary": {
+            "from": 50000
+        },
+        "snippet": {
+            "responsibility": "Реклама и акции: Помощь в проведении <highlighttext>тестов</highlighttext> главных баннеров, расчет участия в акциях Wildberries по шаблонам. Работа с командой: Постановка..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Менеджер по работе с маркетплейсами",
+        "alternate_url": "https://hh.ru/vacancy/130950357",
+        "salary": {
+            "from": 18000
+        },
+        "snippet": {
+            "responsibility": "35% - рабочего времени - обработка заказов, подготовка и упаковка. 10% - приемка товара (могут быть коробки до 20 кг). 10% - самостоятельная отгрузка..."
+        },
+        "area": {
+            "name": "Алматы"
+        }
+    },
+    {
+        "name": "React/JS-разработчик (middle)",
+        "alternate_url": "https://hh.ru/vacancy/130838734",
+        "salary": {
+            "from": 220000
+        },
+        "snippet": {
+            "responsibility": "Развивать библиотеку пользовательских картографических слоёв: определение API, реализация React-модулей, jest-<highlighttext>тесты</highlighttext>. Виджеты геоинформационной платформы с использованием openlayers. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130876728",
+        "salary": {
+            "from": 90000
+        },
+        "snippet": {
+            "responsibility": "Разрабатывать и поддерживать тестовую документацию: <highlighttext>тест</highlighttext>-кейсы, чек-листы, <highlighttext>тест</highlighttext>-планы. Проводить различные виды тестирования: функциональное, регрессионное, интеграционно. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA manual тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/130900814",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Работать с Postman и Swagger. Писать баг-репорты в Jira. Описывать <highlighttext>тест</highlighttext>-кейсы в TMS (TestIT, Allure и др.). "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Деливери Менеджер",
+        "alternate_url": "https://hh.ru/vacancy/131035344",
+        "salary": {
+            "from": 250000
+        },
+        "snippet": {
+            "responsibility": "Контролировать соблюдение сроков, отслеживать загрузку команды. Проводить Planning/PBR/Daily/Retro/PIP/Demo/Review. Обеспечивать соблюдение командой установленных практик / процессов..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Ручной тестировщик в банк",
+        "alternate_url": "https://hh.ru/vacancy/130986263",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Подготовка и актуализация <highlighttext>тест</highlighttext>-кейсов и чек-листов. Подготовка моков и тестовых данных, включая прямое взаимодействие с базами данных и..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Младший аналитик данных",
+        "alternate_url": "https://hh.ru/vacancy/131012665",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Построение аналитических моделей (покупательское поведение/предпочтения, оценка эффективности персональных коммуникаций и маркетинговых кампаний). Выполнение ad-hock анализа по запросу бизнес..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Java разработчик в банк",
+        "alternate_url": "https://hh.ru/vacancy/130986261",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Участие в проектировании архитектуры приложений и сервисов. Написание и поддержка модульных и интеграционных <highlighttext>тестов</highlighttext>. Оптимизация запросов к базам данных и..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Middle QA Engineer (направление Страхование) / Ручной тестировщик",
+        "alternate_url": "https://hh.ru/vacancy/131008063",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Создать прозрачность: через <highlighttext>тест</highlighttext>-кейсы (в TestIT), отчеты и активное участие на ранних стадиях разработки, сделать свою работу и процессы..."
+        },
+        "area": {
+            "name": "Нижний Новгород"
+        }
+    },
+    {
+        "name": "Программист программного обеспечения",
+        "alternate_url": "https://hh.ru/vacancy/131035888",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Проектировать схемы данных, оптимизировать запросы и поддерживать консистентность в SQL и NoSQL базах. - Покрывать код <highlighttext>тестами</highlighttext>, проводить code review, участвовать..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Слесарь-сборщик БПЛА",
+        "alternate_url": "https://hh.ru/vacancy/130404345",
+        "salary": {
+            "from": 110000
+        },
+        "snippet": {
+            "responsibility": "Сборка и монтаж компонентов беспилотных летательных аппаратов (БПЛА) согласно технической документации. Проведение первичных <highlighttext>тестов</highlighttext> и проверок собранных аппаратов. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Пекарь",
+        "alternate_url": "https://hh.ru/vacancy/130964420",
+        "salary": {
+            "from": 5500
+        },
+        "snippet": {
+            "responsibility": "Замес ржано-пшеничного и пшеничного <highlighttext>теста</highlighttext>. - Приготовление густых заквасок и жидких заварок. - Работа в подкатных дежах на тестомесильных машинах периодического..."
+        },
+        "area": {
+            "name": "Минск"
+        }
+    },
+    {
+        "name": "Бухгалтер",
+        "alternate_url": "https://hh.ru/vacancy/130983894",
+        "salary": {
+            "from": 120000
+        },
+        "snippet": {
+            "responsibility": "Полное ведение бухгалтерского и налогового учета по двум юридическим лицам. Составление и сдача отчетности в налоговую и фонды, органы статистики. "
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "Специалист по тестированию",
+        "alternate_url": "https://hh.ru/vacancy/130922014",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Видов программного обеспечения и подходов к его тестированию. Техник <highlighttext>тест</highlighttext>-дизайна и <highlighttext>тест</highlighttext>-анализа. Тестовых артефактов и правил оформления тестовой..."
+        },
+        "area": {
+            "name": "Нижний Новгород"
+        }
+    },
+    {
+        "name": "Инженер по тестированию (ручной)",
+        "alternate_url": "https://hh.ru/vacancy/130955812",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Функциональным (web, mobile), регрессионным, интеграционным тестированием онлайн-банка. Созданием <highlighttext>тест</highlighttext>-планов и <highlighttext>тест</highlighttext>-кейсов. Локализацией и заведением дефектов. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Разработчик Python",
+        "alternate_url": "https://hh.ru/vacancy/130962546",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Контейнеризация (Docker, Docker Compose) и деплой в Kubernetes, частичная настройка DevOps-процессов (CI/CD: Jenkins, ArgoCD). Разработка unit-<highlighttext>тестов</highlighttext>, код..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Junior Product Manager/Менеджер по продукту",
+        "alternate_url": "https://hh.ru/vacancy/131039016",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Изучить функционал и механику работы нашего сервиса бронирования отелей изнутри. Помогать в ведении бэклога команды: участвовать в оценке объема, обсуждении..."
+        },
+        "area": {
+            "name": "Санкт-Петербург"
+        }
+    },
+    {
+        "name": "QA engineer",
+        "alternate_url": "https://hh.ru/vacancy/130921267",
+        "salary": {
+            "from": 80000
+        },
+        "snippet": {
+            "responsibility": "Ручное тестирование web-приложений, связанных с партнёрской программой. Активное взаимодействие с командой разработчиков в процессе работы над задачами. "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Manual QA Engineer",
+        "alternate_url": "https://hh.ru/vacancy/130982094",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Подготовка тестовых данных. Анализ, разработка и использование тестовой документации (<highlighttext>тест</highlighttext>-кейсы, отчеты о тестировании и т.д.). Внесение обнаруженных ошибок..."
+        },
+        "area": {
+            "name": "Ижевск"
+        }
+    },
+    {
+        "name": "Дизайнер карточек для маркетплейсов",
+        "alternate_url": "https://hh.ru/vacancy/130856578",
+        "salary": {
+            "from": 80000
+        },
+        "snippet": {
+            "responsibility": "Создавать 2–3 варианта главного слайда для A/B-<highlighttext>тестов</highlighttext>. Работать с продающими триггерами (подарок, гипоаллергенность, тренд, минимализм). "
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Cтарший Backend-разработчик в MAX",
+        "alternate_url": "https://hh.ru/vacancy/131027417",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Осуществлять мониторинг и обеспечивать стабильность систем. Разрабатывать модульные, функциональные и end-2-end <highlighttext>тесты</highlighttext>. Участвовать в code review."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Middle Manual QA (Highload, SaaS)",
+        "alternate_url": "https://hh.ru/vacancy/131029182",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Создавать и поддерживать актуальными <highlighttext>тест</highlighttext>-кейсы, чек-листы и <highlighttext>тест</highlighttext>-планы. Тестировать веб: функционал, регресс, UI и интеграции. "
+        },
+        "area": {
+            "name": "Волгоград"
+        }
+    },
+    {
+        "name": "QA-тестировщик сервисов ИБ",
+        "alternate_url": "https://hh.ru/vacancy/130897815",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Взаимодействие с разработчиками, функциональное тестирование по ходу спринта. Разработка и актуализация <highlighttext>тест</highlighttext>-кейсов. Регрессионное и smoke автотестирование. Тестирование API (Postman..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "Инженер по тестированию",
+        "alternate_url": "https://hh.ru/vacancy/130891618",
+        "salary": {
+            "from": 0
+        },
+        "snippet": {
+            "responsibility": "Документирование найденных дефектов и контроль их исправления. Разработку тестовой документации (<highlighttext>тест</highlighttext>-кейсы, чек-листы). Развертывание и поддержание тестовых сред в..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    },
+    {
+        "name": "QA Manual специалист",
+        "alternate_url": "https://hh.ru/vacancy/130919330",
+        "salary": {
+            "from": 160000
+        },
+        "snippet": {
+            "responsibility": "Первичный анализ требований, критерии приема. Составление тестовой документации: чек-листы, <highlighttext>тест</highlighttext>-кейсы, баг-репорты, отчеты о тестировании. Составление и актуализация..."
+        },
+        "area": {
+            "name": "Москва"
+        }
+    }
+]
